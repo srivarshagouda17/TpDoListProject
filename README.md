@@ -1,6 +1,6 @@
 # ToDoListProject
 
-A simple Python to-do list app made by Ramu Goud.
+A simple Python to-do list app made by srivarsha.
 
 ## What it does
 - Lets you add tasks
